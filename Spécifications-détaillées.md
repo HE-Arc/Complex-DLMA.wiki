@@ -1,5 +1,3 @@
-# Spécifications détaillées
-
 Ci-dessous la liste des fonctionnalités pour chaque page de l'application.
 
 ## Fonctionnalités minimales
