@@ -1,3 +1,5 @@
+Les maquettes ci-dessous ont été réalisées à l'aide du logiciel Balsamiq.
+
 ## Page d'accueil
 ![Maquette de la page d'accueil](https://cdn.discordapp.com/attachments/494756151410294784/494937287071891456/Home.png)
 
