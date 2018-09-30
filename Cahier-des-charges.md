@@ -5,7 +5,7 @@
 * Serveur de déploiement (à définir)
 * Repo Github
 
-## Introduction
+## Principe du jeu
 
 Notre jeu s'inspire essentiellement d'un jeu déjà existant either.io (voir screenshot ci-dessous).
 Le principe de notre application est de proposer un choix entre deux possibilités à l'utilisateur. Il n'y à pas de réponses juste ou fausse, il s'agit simplement d'un choix ou chaque personne pourra donner son avis personnel. Le but est de jouer et de se comparer à la majorité des utilisateurs.
