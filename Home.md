@@ -6,6 +6,6 @@ Welcome to the Complex-DLMA wiki!
     * Wohlfahrt Alexander
 
 * Documents
-    * [Cahier des charges](Cahier des charges)
-    * [Spécifications détaillées](Spécifications détaillées)
+    * [Cahier des charges](Cahier-des-charges)
+    * [Spécifications détaillées](Spécifications-détaillées)
     * [Maquettes](Maquettes)
