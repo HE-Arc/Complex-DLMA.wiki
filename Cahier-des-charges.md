@@ -1,6 +1,9 @@
 ## Ressources
 
-* Laravel 5.7 / Php 7.1 
+* Laravel 5.7
+* Apache 2.4.25
+* PHP 7.1.3
+* MySQL 5.7.17
 * Easy PHP ou autre serveur web local de tests
 * Serveur de déploiement (à définir)
 * Repo Github
