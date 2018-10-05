@@ -12,4 +12,4 @@ Welcome to the Complex-DLMA wiki!
     * [Modèle Conceptuel de Données](Modèle-Conceptuel-de-Données)
     * [Modèle Logique de Données](Modèle-Logique-de-Données)
     * [UML base de données](UML-base-de-données)
-    * [Modèle MVC](modèle-mvc)
+    * [Structure MVC](structure-mvc)
