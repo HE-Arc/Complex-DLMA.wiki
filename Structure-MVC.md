@@ -1,3 +1,5 @@
+NtH = Nice to Have
+
 ## Contrôleurs
 * default
 * home
@@ -28,5 +30,3 @@
 ## Vues partielles
 * header
 * footer
-
-NtH = Nice to Have
