@@ -3,11 +3,11 @@ NtH = Nice to Have
 ## Contrôleurs
 * default
 * home --> page
-* login
-* registration
+* login --> page
+* registration --> page
 * logout
-* sign_in --> page
-* sign_up --> page
+* sign_in
+* sign_up
 * create_choice --> page
 * add_choice
 * delete_choice (NtH)
