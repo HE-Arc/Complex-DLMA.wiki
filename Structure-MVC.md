@@ -5,7 +5,7 @@ NtH = Nice to Have
 * home --> page
 * login --> page
 * registration --> page
-* logout
+* sign_out
 * sign_in
 * sign_up
 * create_choice --> page
