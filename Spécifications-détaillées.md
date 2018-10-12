@@ -54,3 +54,9 @@ Ci-dessous la liste des fonctionnalités pour chaque page de l'application.
 
 * Formulaire
     * Ajout d'un champs permettant de préciser le choix
+
+### Chat
+
+* Utiliser les web sockets pour créer un chat
+    * Permet de découvrir les web sockets
+    * Une fois connecté les utilisateurs peuvent discuter
