@@ -37,6 +37,11 @@ Ci-dessous la liste des fonctionnalités pour chaque page de l'application.
     * Bouton publier
     * Captcha
 
+### Design amélioré
+
+* Passer du temps sur le design
+    * Page d'accueil surtout
+
 ## Fonctionnalités supplémentaires
 
 ### Page d'accueil
