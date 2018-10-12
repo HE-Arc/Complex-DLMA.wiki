@@ -48,7 +48,7 @@ Ci-dessous la liste des fonctionnalités pour chaque page de l'application.
 * L'utilisateur peut trier les questions de plusieurs façons
     * Hot (Questions les plus répondues en premier)
     * New (Questions récentes en premier)
-    * Validated (Questions ayant passé le "temps de test" au minimum et ayant le ratio participation/signalement le plus faible en premier, évite les question inapropriées)
+    * Validated (Questions ayant passé le "temps de test" au minimum et ayant le ratio participation/signalement le plus faible en premier, évite les question inappropriées)
 
 ### Page de création de choix
 
