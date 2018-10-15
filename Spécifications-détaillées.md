@@ -25,7 +25,7 @@ Ci-dessous la liste des fonctionnalités pour chaque page de l'application.
 
 ### Page d'accueil
 
-* Si logger
+* Si logué
     * Ajouter un commentaire au choix actuel
     * Aller sur la page de création de choix
 
