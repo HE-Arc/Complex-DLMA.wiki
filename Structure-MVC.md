@@ -8,7 +8,7 @@ NtH = Nice to Have
 * sign_out
 * sign_in
 * sign_up
-* create_choice --> page
+* create_dlma --> page
 * add_choice
 * delete_choice (NtH)
 * update_choice (NtH)
