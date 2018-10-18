@@ -25,7 +25,7 @@ NtH = Nice to Have
 * home
 * login
 * registration
-* create_choice
+* create_dlma
 
 ## Vues partielles
 * header
