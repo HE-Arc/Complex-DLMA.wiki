@@ -32,6 +32,8 @@ Lorsque quelque chose provient de Laravel de base, cela est clairement indiqué 
 * Question
 
 ## Vues
+* dashboard --> (home --> laravel)
+
 ### auth --> laravel
 * email
 * reset
@@ -47,5 +49,4 @@ Lorsque quelque chose provient de Laravel de base, cela est clairement indiqué 
 
 ### pages
 * index
-* dashboard
 * create_dlma
