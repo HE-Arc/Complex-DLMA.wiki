@@ -43,6 +43,8 @@ Lorsque quelque chose provient de Laravel de base, cela est clairement indiqué 
 
 ### inc
 * navbar
+* header
+* footer
 
 ### layouts --> laravel
 * app --> vue par défaut
