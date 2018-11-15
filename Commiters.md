@@ -1,3 +1,3 @@
-- Chacun Guillaume
+- Chacun Guillaume -> ChacunGu
 - Herbelin Ludovic -> Naralas1, Ludovic Herbelin
 - Wohlfahrt Alexander -> SpicyPaper
