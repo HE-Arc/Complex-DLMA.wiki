@@ -4,7 +4,7 @@ Bienvenue sur le wiki de Complex-DLMA !
 
 * Membres de l'équipe :
     * [Chacun Guillaume](https://github.com/ChacunGu)
-    * [Herbelin Ludovic](https://github.com/Naralas1)
+    * [Herbelin Ludovic](https://github.com/Naralas)
     * [Wohlfahrt Alexander](https://github.com/SpicyPaper)
 
 * Documents
