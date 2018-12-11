@@ -1,4 +1,7 @@
-Welcome to the Complex-DLMA wiki!
+Bienvenue sur le wiki de Complex-DLMA !
+
+* Rendu final
+    * [Rendu final HE-ARC](rendu-final-he-arc)
 
 * Membres de l'équipe :
     * [Chacun Guillaume](https://github.com/ChacunGu)
