@@ -64,11 +64,35 @@ Note : <u>**en cas de crash du container**</u>, tous les package Node.js sont d�
 
 *-- Taper la commande affichée dans l'output de la commande précédente. --*
 
+## Utilisation de Node.js avec l'infrastructure fournie
 
+Nous avons rencontré un problème lors du premier déploiement de notre application Node.js sur l'infrastructure fournie par la HE-Arc qui nous empêchait d'établir un websocket entre le serveur Node et un client.
 
+Il s'est avéré que le problème provenait du fait que le client essayait de communiquer sur un port inaccessible depuis l'extérieur du serveur web. Les seuls ports disponibles étaient le 443 (https) et le 80 (http).
 
+Nous avons donc modifié les fichiers de configuration du serveur de telle manière qu'il redirige les requêtes du client Node sur un port interne spécifique sur lequel écoute le serveur Node.js.
 
+Nous avons ainsi modifié le fichier ```~/www/config/nginx.conf``` pour y ajouter la route suivante :
+```
+location ~ ^/socket\.io {
+        proxy_pass http://localhost:1337;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header Host $http_host;
+        proxy_redirect off;
 
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
 
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $http_connection;
+    }
+```
 
+Selon la configuration ci-dessus, le client Node.js doit donc communiquer à l'adresse 
+```"wss://complexdlma.srvz-webapp.he-arc.ch:443/socket.io"``` et le serveur doit écouter à l'adresse ```127.0.0.1:1337```.
 
+**Source :**
+[L'article traitant de la configuration de Nginx duquel nous avons trouvé la solution à ce problème (consulté le 14.12.18)](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04)
+
+Problème résolu grâce à J.Crescoli.
