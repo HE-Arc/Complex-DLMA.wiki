@@ -1,6 +1,6 @@
 # Détails pour le rendu
 
-## État actuel
+## 1. État actuel
 
 Commençons déjà juste par dire que nous avons largement respecté les objectifs fixés au départ.  
 Les fonctionnalités minimales et visées sont toutes terminées.  
@@ -10,13 +10,13 @@ Nous avons également réalisé des fonctionnalités supplémentaires comme la r
 Le site est parfaitement utilisable, pour preuve nous avons décidé de le partager à toute la classe.  
 Le site à très bien résister aux tests, nous avons également pu déceler quelques faiblesses que nous avons pu corriger immédiatement. Les gens étaient très enthousiastes à l'idée de créer leur DLMAs et de donner leur avis !  
 
-## Documents de rendu
+## 2. Documents de rendu
 
 - Diagramme de base de données
 - Document de déploiement
 - autres ?
 
-## Améliorations possibles
+## 3. Améliorations possibles
 
 Les points qui vont suivre sont uniquement des améliorations et n'étaient donc pas "essentielles".
 
