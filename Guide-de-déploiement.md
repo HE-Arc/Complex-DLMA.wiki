@@ -28,7 +28,7 @@ Note : <u>**en cas de crash du container**</u>, tous les package Node.js sont d�
 
 ```composer dump-auto```
 
-**À ne faire qu'en cas de reset des données de la bdd :**
+**À ne faire qu'en cas de volonté de reset les données de la bdd :**
 
 ```php artisan migrate:refresh```
 
