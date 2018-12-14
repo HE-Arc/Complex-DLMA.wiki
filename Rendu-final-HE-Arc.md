@@ -12,9 +12,9 @@ Le site a très bien résisté aux tests et les quelques faiblesses que nous avo
 
 ## 2. Documents de rendu
 
-- Diagramme de base de données
-- Document de déploiement
-- autres ?
+- [Diagramme de base de données](UML-base-de-données)
+- [Guide de déploiement](Guide-de-déploiement)
+- [Home page avec les liens vers tous les documents](Home)
 
 ## 3. Améliorations possibles
 
