@@ -20,6 +20,13 @@ Le site a très bien résisté aux tests et les quelques faiblesses que nous avo
 
 Les points qui suivent sont uniquement des améliorations et n'étaient donc pas "essentiels".
 
+### Problème lors du reset du mot de passe
+
+L'utilisateur à la possibilité de reset son mot de passe à l'aide d'un lien sur la page de connexion.  
+En local cela marchait bien, mais sur le serveur nous obtenons une erreur 500.  
+Par manque de temps et parce que cette fonctionnalité n'est pas principale, nous n'avons pas jugé utile de résoudre le problème.  
+Nous vous le mentionnons simplement ici, pour vous signaler que ce problème existe et que nous en sommes conscient.
+
 ### Spam des réponses des utilisateurs anonymes
 
 Actuellement, un utilisateur, s'il n'est pas logué, peut "spam" une réponse en rafraîchissant la page et en cliquant sur sa réponse. Le compteur de vote du DLMA peut donc être faussé. Nous voulions vraiment laisser les gens voter sans être authentifié pour avoir un jeu simple sans la nécessiter de s'inscrire pour pouvoir participer. Si l'utilisateur est authentifié, le compteur des réponses sera ajusté et sa réponse dans la table associative modifiée.
