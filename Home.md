@@ -2,7 +2,6 @@ Bienvenue sur le wiki de Complex-DLMA !
 
 * **[Rendu final HE-ARC](rendu-final-he-arc)**
 * **[Guide de déploiement](Guide-de-déploiement)**
-* **[Project Presentation](files/ComplexDLMA_Presentation.pdf "ComplexDLMA Présentation")**
 
 * Membres de l'équipe :
     * [Chacun Guillaume](https://github.com/ChacunGu)
